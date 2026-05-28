@@ -1,0 +1,4 @@
+#!/bin/sh
+
+PS1='${PWD/#"$HOME"/\~} $ '
+bind '^L=clear-screen'
